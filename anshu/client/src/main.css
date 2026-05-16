@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f4f8ff;
+  --bg-2: #e8f1ff;
+  --text: #0f172a;
+  --muted: #475569;
+  --card: rgba(255, 255, 255, 0.6);
+  --border: rgba(255, 255, 255, 0.7);
+  --accent: #0ea5e9;
+  --accent-2: #14b8a6;
+}
+
+.dark {
+  --bg: #070b14;
+  --bg-2: #101a2b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --card: rgba(16, 23, 42, 0.65);
+  --border: rgba(148, 163, 184, 0.18);
+  --accent: #22d3ee;
+  --accent-2: #2dd4bf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 20%, var(--bg-2), transparent 40%),
+    radial-gradient(circle at 80% 0%, #1d4ed833, transparent 30%),
+    radial-gradient(circle at 50% 100%, #14b8a633, transparent 35%),
+    var(--bg);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.glass {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.14);
+  backdrop-filter: blur(14px);
+}
+
+.fade-in {
+  animation: fade-in 0.6s ease;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
